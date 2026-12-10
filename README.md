@@ -14,7 +14,7 @@ Elvarone Radio FM is a free iPhone app in the Music category on the App Store. I
   <tr>
     <td align="center"><img src="images/iphone-01-home.jpg" width="200" alt="Elvarone FM home screen on iPhone: Find your frequency, the Roam button, country filters, a trending station and a list of popular stations worldwide"><br><sub>Stations from around the world</sub></td>
     <td align="center"><img src="images/iphone-02-player.jpg" width="200" alt="Now Playing screen for NPR 24 Hour Program Stream with a live audio visualizer, sleep timer, favorite button, Live Captions and Identify song"><br><sub>Now playing</sub></td>
-    <td align="center"><img src="images/iphone-03-song-id.jpg" width="200" alt="Identify song result on a smooth jazz station: Mesa Moon by Gregg Karukas, with buttons to add it to a playlist and listen again"><br><sub>Identify the song on air</sub></td>
+    <td align="center"><img src="images/iphone-03-song-id.jpg" width="200" alt="Identify song result on a smooth jazz station: Mesa Moon by Gregg Karukas, with buttons to add it to a playlist or identify again"><br><sub>Identify the song on air</sub></td>
     <td align="center"><img src="images/iphone-04-search.jpg" width="200" alt="Search results for BBC: 139 stations found, with BBC World Service as the top match and BBC Radio 4, Radio 6 Music, Radio 2 and Radio 5 Live below"><br><sub>Search by name, city, country or genre</sub></td>
   </tr>
 </table>
