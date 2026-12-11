@@ -88,6 +88,17 @@ Live captions are a Pro feature for talk radio and news.
 - Show captions full screen.
 - Like Song ID, captions do not work on every station.
 
+<table>
+  <tr>
+    <td align="center"><img src="images/iphone-captions-in-player.jpg" width="200" alt="Live captions under the player for BBC Radio 4, showing a news report as text while it plays"><br><sub>Captions under the player</sub></td>
+    <td align="center"><img src="images/iphone-captions-full-screen.jpg" width="200" alt="Full-screen live captions of a BBC Radio 4 news report about hospital admissions in England"><br><sub>Full screen</sub></td>
+    <td align="center"><img src="images/iphone-captions-with-translation.jpg" width="200" alt="Full-screen BBC Radio 4 captions with a Simplified Chinese translation under each English sentence"><br><sub>With translation</sub></td>
+    <td align="center"><img src="images/iphone-captions-spanish.jpg" width="200" alt="Full-screen live captions in Spanish for esRadio Madrid"><br><sub>Other languages, e.g. Spanish</sub></td>
+  </tr>
+</table>
+
+<sub>Screenshots from an iPhone with the app in Traditional Chinese, so the small labels are in Chinese. Captions are machine transcription of live radio and can contain mistakes.</sub>
+
 ## Apple Watch, CarPlay and more
 
 ### Apple Watch
